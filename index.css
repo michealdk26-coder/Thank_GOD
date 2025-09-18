@@ -1,0 +1,244 @@
+.free{
+  height: 60px;
+  width: 1200px;
+  background-color: lightgrey;
+  border-radius: 30px;
+  margin-left: 20px;
+  margin-right: 20px;
+  display: flex;
+    justify-content: space-between;
+    background-color: #755331;
+}
+
+.vist{
+    font-size: 20px;
+    margin-left: 20px;
+    display: flex;
+    align-items: center;
+    color: white;
+}
+
+.right{
+    display: flex;
+    gap: 30px;
+    padding: 15px;
+    align-items: center;
+    color: white;
+}
+
+.us{
+    padding: 10px 15px;
+    border-radius: 40px;
+    background-color: #64411f;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+    align-items: center;
+    gap: 5px;
+    animation: identifier 1s forwards;
+}
+
+@keyframes identifier{
+    from{
+        opacity: 0;
+        transform: translateX(-20px);
+    }
+    to{
+        opacity: 1;
+        transform: translateX(0);
+    }
+    
+}
+
+.giraffe{
+    background-image: url(./images/giraffe.jpg);
+    height: 490px;
+    width: auto;
+}
+
+.Discover{
+    margin-top: 120px;
+    color: white;
+    font-size: 25px;
+    margin-left: 30px;
+}
+
+.heart{
+    font-size: 40px;
+    margin-left: 30px;
+    color: white;
+}
+
+.dunes{
+    color: white;
+    margin-left: 30px;
+}
+
+.we{
+    margin-left: 30px;
+     padding: 10px 15px;
+    border-radius: 40px;
+    background-color: #64411f;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+    align-items: center;
+    gap: 5px;
+    animation: identifier 1s forwards;
+
+}
+
+.fourth{
+    background-color: white;
+    height: 600px;
+}
+
+.third{
+    display: flex;
+    /* justify-content: space-between; */
+    background-color: white
+    height: 600px;
+}
+
+.dont-beg{
+    width: 50%;
+    background-color: white;
+
+}
+
+.beg{
+    background-color: white;
+}
+
+.big{
+    margin-top: 200px;
+    font-size: 30px;
+    color: #a76c34;
+    margin-left: 50px;
+}
+
+.gef{
+    margin-left: 50px;
+    color: black;
+    font-size: 25px;
+
+}
+
+.missions{
+    font-size: 15px;
+    margin-left: 50px;
+    color: black;
+}
+
+.fifth{
+    background-image: url(./images/house.jpg);
+    height: 500px;
+    width: auto;
+
+}
+
+
+p{
+    padding-top: 150px;
+    color: white;
+    padding-left: 500px;
+    font-size: 30px;
+}
+
+.box{
+    width: 210px;
+    height: 150px;
+    border: 1px solid #382411;
+    background-color: #382411;
+    font-size: 15px;
+    border-radius: 30px;
+    margin-left: 50px;
+    display: grid;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.wild{
+    display: flex;
+    align-items: center;
+    color: white;
+    margin-top: 20px;
+    margin-left: 40px;
+}
+span{
+    color: white;
+}
+.pack{
+    display: flex;
+    align-items: center;
+    /* justify-content: space-between; */
+    gap: 10px;
+    padding-left: 35px;
+}
+
+.sixth{
+    background-color: #e4d1c0;
+    height: 500px;
+    width: auto;
+}
+
+.pop{
+  color: #a76c34;
+  font-size: 30px;
+  padding-top: 70px;
+}
+
+button{
+    border: none;
+    background-color: white;
+    padding:20px;
+    border-radius: 30px;
+    font-size: 15px;
+    cursor: pointer;
+    background-color: #a76c34;
+    margin-left: 150px;
+   
+}
+
+.white{
+    background-color: white;
+    color: #a76c34;
+    border-radius: 30px;
+}
+
+.folu{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 30px;
+    gap: 20px;
+    padding: 0px 20px;
+}
+
+.dolu{
+    height: 510px;
+    display: flex;
+    gap: 20px;
+    background-color:#e4d1c0;
+    width: auto;
+    display: flex;
+    justify-content: space-between;
+}
+.colu{
+
+    display: flex;
+    gap: 20px;
+    background-color:#e4d1c0;
+    wid
+}
+
+p{
+    padding-top: 10px;
+    font-size: 50px;
+    color: #a76c34;
+}
